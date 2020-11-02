@@ -11,6 +11,7 @@ https://danklammer.com/articles/
 gcc使用入门教程 https://blog.csdn.net/yc461515457/article/details/50907393
 传统算法 https://www.cxyxiaowu.com/suanfa-2/suanfa
 C语言50列 https://blog.csdn.net/acm147258369/article/details/84960755
+高性能服务器开发C++：http://balloonwj.gitee.io/cpp-guide-web/
 C++ Google开源风格指南 https://blog.csdn.net/acm147258369/article/details/84960755 
 https://www.boost.org/
 微软 Modern C++ https://docs.microsoft.com/en-us/previous-versions/hh567368(v=vs.140)?redirectedfrom=MSDN
